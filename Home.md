@@ -11,7 +11,9 @@
 ### 云主机
 用的是阿里云。
 
-
 ## 安装ImageMagick
 ### CentOS 6.5
     $ yum install ImageMagick ImageMagick-devel
+
+## 安装Nginx并运行程序在80端口
+详见[./deploy/README.md](./deploy/README.md)
