@@ -1,22 +1,22 @@
 ## 域名和云主机
 ### 域名
-[meidebook.com](http://meidebook.com)是在[万网](http://wanwang.aliyun.com/)注册的，备案和管理都比较方便。
+　　[meidebook.com](http://meidebook.com)是在[万网](http://wanwang.aliyun.com/)注册的，备案和管理都比较方便。
 
-通过增加A记录进行解析，如果需要，请别忘记把顶层域名（不带www）也解析到“你的主机IP”。
+　　通过增加A记录进行解析，如果需要，请别忘记把顶层域名（不带www）也解析到“你的主机IP”。
 
-“*”表示泛域名解析，并不会包括顶层域名。
+　　“*”表示泛域名解析，并不会包括顶层域名。
 
-做完解析后，可以用`ping meidebook.com`、`ping www.meidebook.com`查看解析有没有生效。
+　　做完解析后，可以用`ping meidebook.com`、`ping www.meidebook.com`查看解析有没有生效。
 
 ### 云主机
-用的是阿里云。
+　　用的是阿里云。
 
 ## 数据库
-选择[SQLite](http://sqlite.com/)作为数据库的原因是SQLite很轻量级，小项目不必要用中型数据库。之前在小项目中用PostgreSQL，因为没有及时备份数据，丢过数据。SQLite数据库就是一个文件，备份起来很容易。
+　　选择[SQLite](http://sqlite.com/)作为数据库的原因是SQLite很轻量级，小项目不必要用中型数据库。之前在小项目中用PostgreSQL，因为没有及时备份数据，丢过数据。SQLite数据库就是一个文件，备份起来很容易。
 
 ## 安装ImageMagick
 ### CentOS 6.5
     $ yum install ImageMagick ImageMagick-devel
 
 ## 安装Nginx并运行程序在80端口
-详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
+　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
