@@ -22,5 +22,5 @@
 ## 安装Nginx并运行程序在80端口
 　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
 
-## TODOS
+## TODOs
 * 考虑加一个统一的导航菜单，包括“首页、退出登录等”。
