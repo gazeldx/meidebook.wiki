@@ -16,4 +16,4 @@
     $ yum install ImageMagick ImageMagick-devel
 
 ## 安装Nginx并运行程序在80端口
-详见[./deploy/README.md](./deploy/README.md)
+详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
