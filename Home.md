@@ -12,7 +12,7 @@
 　　用的是阿里云。
 
 ## 数据库
-　　选择[SQLite](http://sqlite.com/)作为数据库的原因是SQLite很轻量级，小项目不必要用中型数据库。之前在小项目中用PostgreSQL，因为没有及时备份数据，丢过数据。SQLite数据库就是一个文件，备份很容易。
+　　选择[SQLite](http://sqlite.com/)作为数据库的原因是SQLite很轻量级，小项目不必要用中型数据库。之前在小项目中用PostgreSQL，因为没有及时备份数据，丢过数据。SQLite数据库就是一个文件，备份更容易。
 
 ## 安装ImageMagick
 ### CentOS 6.5
