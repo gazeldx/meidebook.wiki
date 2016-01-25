@@ -23,6 +23,7 @@
 　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
 
 ## TODOs
+* 多个css压缩到一个中
 * 显示的图片最好不要直接显示大图，用中图试试。
 * 回复完成后应该提示回复成功。
 * 考虑加一个统一的导航菜单，包括“首页、退出登录等”。
