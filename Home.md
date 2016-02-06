@@ -15,6 +15,9 @@
 ## 数据库
 　　选择[SQLite](http://sqlite.com/)作为数据库的原因是SQLite很轻量级，小项目不必要用中型数据库。之前在小项目中用PostgreSQL，因为没有及时备份数据，丢过数据。SQLite数据库就是一个文件，备份更容易。
 
+### 查看项目的数据
+比如有多少用户，多少书，哪些回复等，用本人写的[ruby-db-admin](https://github.com/gazeldx/ruby-db-admin)就不错。
+
 ## 安装ImageMagick
 ### CentOS 6.5
     $ yum install ImageMagick ImageMagick-devel
