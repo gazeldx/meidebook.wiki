@@ -26,8 +26,8 @@
 　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
 
 ## TODOs
-* 回复允许上传图片
-* 可以查看所有已经上传的图书，方便管理员看数据
+* 允许中文汉字的图书编号，编号允许一位
+* 可以查看所有已，经上传的图书，方便管理员看数据
 * 首页加入回车直接搜索
 * 多个css压缩到一个中
 * 显示的图片最好不要直接显示大图，用中图试试。
