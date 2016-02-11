@@ -26,6 +26,8 @@
 　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
 
 ## TODOs
+* 图书verify后才有效
+* 个性域名
 * 允许中文汉字的图书编号，编号允许一位
 * 可以查看所有已，经上传的图书，方便管理员看数据
 * 首页加入回车直接搜索
