@@ -25,8 +25,10 @@
 ## 安装Nginx并运行程序在80端口
 　　详见[./deploy/README.md](https://github.com/gazeldx/meidebook/blob/master/deploy/README.md)
 
-## TODOs
+## 其它
+图书信息查询调用[豆瓣读书API](https://developers.douban.com/wiki/?title=book_v2)
 
+## TODOs
 * 我读过的图书
 * 图书的书名和ISBN信息等，可用于显示在书对应等页面
 * 允许中文汉字的图书编号，编号允许一位
