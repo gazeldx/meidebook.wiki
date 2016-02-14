@@ -29,7 +29,7 @@
 图书信息查询调用[豆瓣读书API](https://developers.douban.com/wiki/?title=book_v2)
 
 ## TODOs
-* Email设置
+* Email设置，注册完成后自动跳转到设置
 * 我读过的图书
 * 图书的书名和ISBN信息等，可用于显示在书对应等页面
 * 允许中文汉字的图书编号，编号允许一位
