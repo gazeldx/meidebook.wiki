@@ -1,5 +1,5 @@
 # 美德公益图书
-把好书送人，请他读完后传给下个人
+把好书送人，请他读完后传给下个人！
 ## 域名和云主机
 ### 域名
 　　[meidebook.com](http://meidebook.com)是在[万网](http://wanwang.aliyun.com/)注册的，备案和管理都比较方便。
