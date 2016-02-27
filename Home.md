@@ -30,6 +30,7 @@
 图书信息查询调用[豆瓣读书API](https://developers.douban.com/wiki/?title=book_v2)
 
 ## TODOs
+* 显示多少本书、多少人捐了书等信息
 * 认领跳转到登录页面不太合适。
 * 设置密码
 * 找回密码，用核对手写文字与捐书人笔迹的方式
