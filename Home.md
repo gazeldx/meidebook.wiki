@@ -30,7 +30,6 @@
 图书信息查询调用[豆瓣读书API](https://developers.douban.com/wiki/?title=book_v2)
 
 ## TODOs
-* 允许中文汉字的图书编号，编号允许一位
 * 设置密码
 * 找回密码，用核对手写文字与捐书人笔迹的方式
 * 搜索图书中的弹出框应该能自动消失，像[weui demo](http://weui.github.io/weui/#toast) 一样
